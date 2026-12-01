@@ -56,6 +56,9 @@ export const site = {
         "Continued research and development in Fall 2026, resolving session bugs, conducting user testing and feedback collection, and expanding platform compatibility through macOS and Windows ports.",
         "Presented the project’s architecture, machine learning methodology, and research findings at the ERSP Research Symposium to 200+ attendees.",
       ],
+      links: {
+        demo: "https://oscarv06-cs.github.io/ClassifAI-Portfolio/",
+      },
     },
   ],
   projects: [

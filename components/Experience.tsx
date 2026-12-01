@@ -34,6 +34,18 @@ export function Experience() {
                 </li>
               ))}
             </ul>
+            {"links" in job && job.links?.demo ? (
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a
+                  href={job.links.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-ink underline decoration-teal-bright/40 underline-offset-4 transition-colors hover:text-teal hover:decoration-teal"
+                >
+                  ClassifAI demo
+                </a>
+              </div>
+            ) : null}
           </article>
         ))}
       </div>
